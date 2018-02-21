@@ -10,4 +10,5 @@
 ![](https://mijora.ams3.digitaloceanspaces.com/prn4.png)
 
 6.	Gavome Omniva lipduką.
+
 ![](https://mijora.ams3.digitaloceanspaces.com/prn5.png)
