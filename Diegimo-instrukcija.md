@@ -1,15 +1,15 @@
-# Omniva Modulio opencart 1.7 sistemai diegimo instrukcijos.
+# Omniva Modulio prestashop 1.7 sistemai diegimo instrukcijos.
 
-Modulis skirtas opencart sistemai pridėti omniva kurjerio ir paštomatų siuntimo galimybes elektroninėje parduotuvėje.
+Modulis skirtas prestashop sistemai pridėti omniva kurjerio ir paštomatų siuntimo galimybes elektroninėje parduotuvėje.
 
 
-Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų redagavimo ir perašymo sistemą, kuri nepažeidžia opencart sisteminių bei susijusių failų. Taip rekomenduotina naudoti opencart vqmod valdymo modulį.
+Modulis diegiamas naudojant vqmod https://github.com/vqmod/vqmod/wiki failų redagavimo ir perašymo sistemą, kuri nepažeidžia prestashop sisteminių bei susijusių failų. Taip rekomenduotina naudoti prestashop vqmod valdymo modulį.
 
 ### Diegimui reikmenys 
 
 * ftp, ar susieta programinė įranga, leidžianti pasiekti serverį ir jame esančius parduotuvės failus (FileZilla,WinSCP ar kitos.) 
 * OmnivaLT  įskiepis (zip formatu) 
-* Opencart administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
+* Prestashop administratoriaus teises (įdiegti, redaguoti puslapio prieinamumą ir taip toliau)
 
 ### Diegimo instrukcijos
 **Svarbu!!! Neperašinėkite serveryje esančiu failų neįsitikinus, jog tai nepažeis sistemos.**
