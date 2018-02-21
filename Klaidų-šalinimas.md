@@ -3,7 +3,7 @@
 
 Susidurus su omnivos modulio klaidomis kreiptis su įvardintos klaidos aprašymu, bei jų šalinimui reikalingi šie opencart duomenys.
 
-* Opencart versija pvz (Opencart 1.7.0.0).
+* Prestashop versija pvz (Prestashop 1.7.0.0).
 * Klaidos aprašymas (data, aplinkybės, pobūdis)
 
 ### Sistemos prisijungimai klaidai šalinti:
