@@ -38,3 +38,9 @@ Parsisiuntus modulį iškleisti ZIP archyvą ir pervadinti pagrindinį aplanką 
 
 Modulis paruoštas naudojimui.
 
+***
+
+[Išbandykite](http://prestashop17.omniva.mijora.lt/admin411vfpckp/index.php?controller=AdminLogin&token=3c0f8fef1ba102ee3c64d0a8be3c8645)
+
+> omniva@mijora.lt<br>
+> omniva2018
